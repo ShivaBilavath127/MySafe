@@ -1,0 +1,23 @@
+# Ignore Python source files and build artifacts when publishing executables only
+*.py
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# PyInstaller and build artifacts
+build/
+dist/
+*.spec
+
+# Optional editor/project files
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
